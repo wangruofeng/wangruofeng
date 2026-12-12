@@ -35,7 +35,8 @@
 体验交互式 UI 案例，对比改版前后的效果，复制设计提示词。
 
 **[问舟 A2Make](https://a2make.com/)**<br>
-使用自己的 API Key 与多个模型对话、阅读文档、生成图片和可编辑的 PPT。
+使用自己的 API Key 与多个模型对话、阅读文档、生成图片和可编辑的 PPT。<br>
+[下载 Mac 桌面版 · Apple Silicon (DMG, v0.2.28)](https://github.com/wangruofeng/a2make-releases/releases/download/v0.2.28/a2make-0.2.28-arm64.dmg) · [最新版本](https://github.com/wangruofeng/a2make-releases/releases/latest)
 
 **[ImgCompress Web](https://img-compress.wangruofeng007.com/)**<br>
 直接在浏览器中压缩 JPG、PNG 和 WebP 图片，无需上传文件。<br>
