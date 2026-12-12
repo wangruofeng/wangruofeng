@@ -37,6 +37,9 @@ Try interactive UI examples, compare redesigns side by side, and copy the prompt
 **[A2Make](https://a2make.com/)**<br>
 Bring your own API key to chat with multiple models, read documents, and create images and editable slides.
 
+**[ImgCompress](https://img-compress.wangruofeng007.com/)**<br>
+Compress JPG, PNG, and WebP images in your browser without uploading files.
+
 [Explore more selected projects →](https://x.wangruofeng007.com/en/)
 
 ## Writing and resources
