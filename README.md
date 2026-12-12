@@ -30,7 +30,14 @@
 - **[UI Lab](https://ui-lab.wangruofeng007.com/)** — Try interactive UI examples, compare redesigns side by side, and copy the prompts.
 - **[A2Make](https://a2make.com/)** — Bring your own API key to chat with multiple models, read documents, and create images and editable slides.
 
-[View full portfolio →](https://x.wangruofeng007.com/en/)
+[Explore more selected projects →](https://x.wangruofeng007.com/en/)
+
+## Personal Blog
+
+On [my technical blog](https://wangruofeng007.com/), I share how I build and ship AI, web, iOS, and Flutter apps. I also publish the AI Builders Digest and write about trends in open source.
+
+- **[All projects](https://wangruofeng007.com/about/)** — My About page lists everything I’ve built, including projects and small tools beyond the selections here and in my portfolio.
+- **[GitHub Trending](https://wangruofeng007.com/github-trending/)** — Browse daily, weekly, and monthly rankings, track star growth, and explore language breakdowns and trend analysis.
 
 ## GitHub Activity
 
