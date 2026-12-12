@@ -30,7 +30,14 @@
 - **[UI Lab](https://ui-lab.wangruofeng007.com/)** — 体验交互式 UI 案例，对比改版前后的效果，复制设计提示词。
 - **[问舟 A2Make](https://a2make.com/)** — 使用自己的 API Key 与多个模型对话、阅读文档、生成图片和可编辑的 PPT。
 
-[查看完整作品集 →](https://x.wangruofeng007.com/zh/)
+[浏览更多精选作品 →](https://x.wangruofeng007.com/zh/)
+
+## 个人博客
+
+我在[王若风的技术博客](https://wangruofeng007.com/)分享 AI 应用、Web、iOS 和 Flutter 开发实践，记录产品从设计到上线的过程，也会整理 AI Builders Digest 和开源项目趋势。
+
+- **[全部作品](https://wangruofeng007.com/about/)** — 博客「关于」页汇总了我的所有作品，包括这里和精选作品集里没有展示的项目与小工具。
+- **[GitHub Trending](https://wangruofeng007.com/github-trending/)** — 按日、周、月回看热门开源项目，查看 Star 增长、编程语言分布和趋势分析。
 
 ## GitHub 活动
 
