@@ -38,7 +38,8 @@ Try interactive UI examples, compare redesigns side by side, and copy the prompt
 Bring your own API key to chat with multiple models, read documents, and create images and editable slides.
 
 **[ImgCompress](https://img-compress.wangruofeng007.com/)**<br>
-Compress JPG, PNG, and WebP images in your browser without uploading files.
+Compress JPG, PNG, and WebP images in your browser without uploading files.<br>
+[Native macOS](https://github.com/wangruofeng/imgcompress-macos) · [Windows / macOS (cross-platform)](https://github.com/wangruofeng/imgcompress)
 
 [Explore more selected projects →](https://x.wangruofeng007.com/en/)
 
