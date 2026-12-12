@@ -1,8 +1,21 @@
 <p align="right"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<h1 align="center">Wang Ruofeng</h1>
+<h1 align="center">Wang Ruofeng 👋</h1>
 
-<p align="center"><strong>Independent developer based in China</strong></p>
+<p align="center"><strong>📍 China &nbsp;·&nbsp; 🛠️ Independent Developer</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/-iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS">
+  <img src="https://img.shields.io/badge/-Swift-FA7343?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift">
+  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue">
+  <img src="https://img.shields.io/badge/-OpenAI-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI">
+  <img src="https://img.shields.io/badge/-Claude-CC785C?style=flat-square&amp;logo=anthropic&amp;logoColor=white" alt="Claude">
+  <img src="https://img.shields.io/badge/-Gemini-4285F4?style=flat-square&amp;logo=google&amp;logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/-Cursor-000000?style=flat-square&amp;logo=cursor&amp;logoColor=white" alt="Cursor">
+</p>
 
 <p align="center">
   <a href="https://x.wangruofeng007.com/en/">Portfolio</a> &nbsp;·&nbsp;
@@ -58,4 +71,9 @@ I enjoy cross-platform development and learn by building with new AI tools and f
 
 ## Connect
 
-[Email](mailto:wangruofeng007@gmail.com) · [GitHub](https://github.com/wangruofeng) · [X](https://x.com/oneruofeng) · [Juejin](https://juejin.cn/user/712139266070296) · [WeChat](https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzYzNzI1NjM0NQ==)
+[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wangruofeng)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:wangruofeng007@gmail.com)
+[![X](https://img.shields.io/badge/-X-181717?style=flat-square&logo=x&logoColor=white)](https://x.com/oneruofeng)
+[![掘金](https://img.shields.io/badge/-掘金-1E80FF?style=flat-square&logo=juejin&logoColor=white)](https://juejin.cn/user/712139266070296)
+[![Blog](https://img.shields.io/badge/-Blog-000000?style=flat-square&logo=globe&logoColor=white)](https://wangruofeng007.com/)
+[![微信公众号](https://img.shields.io/badge/-微信公众号-07C160?style=flat-square&logo=wechat&logoColor=white)](https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzYzNzI1NjM0NQ==)
