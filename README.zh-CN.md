@@ -38,7 +38,8 @@
 使用自己的 API Key 与多个模型对话、阅读文档、生成图片和可编辑的 PPT。
 
 **[ImgCompress](https://img-compress.wangruofeng007.com/)**<br>
-直接在浏览器中压缩 JPG、PNG 和 WebP 图片，无需上传文件。
+直接在浏览器中压缩 JPG、PNG 和 WebP 图片，无需上传文件。<br>
+[macOS 原生版](https://github.com/wangruofeng/imgcompress-macos) · [Windows / macOS (跨平台版)](https://github.com/wangruofeng/imgcompress)
 
 [浏览更多精选作品 →](https://x.wangruofeng007.com/zh/)
 
