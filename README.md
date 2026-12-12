@@ -36,7 +36,7 @@ Try interactive UI examples, compare redesigns side by side, and copy the prompt
 
 **[A2Make](https://a2make.com/)**<br>
 Bring your own API key to chat with multiple models, read documents, and create images and editable slides.<br>
-[Download for Mac · Apple Silicon (DMG, v0.2.28)](https://github.com/wangruofeng/a2make-releases/releases/download/v0.2.28/a2make-0.2.28-arm64.dmg) · [Latest release](https://github.com/wangruofeng/a2make-releases/releases/latest)
+[Download for Mac · Apple Silicon (DMG)](https://github.com/wangruofeng/a2make-releases/releases/latest)
 
 **[ImgCompress Web](https://img-compress.wangruofeng007.com/)**<br>
 Compress JPG, PNG, and WebP images in your browser without uploading files.<br>
